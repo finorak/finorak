@@ -11,7 +11,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.facebook.com/profile.php?id=61585852359980" target="blank"><img src="https://jsdelivr.net" alt="Facebook" width="32" height="32" /></a>
+<a href="https://www.facebook.com/profile.php?id=61585852359980" target="blank"><img src="[https://jsdelivr.net](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg)" alt="Facebook" width="32" height="32" /></a>
 <a href="https://instagram.com/megalonia1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="megalonia" height="30" width="40" /></a>
 </p>
 
