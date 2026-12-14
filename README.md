@@ -12,7 +12,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://fb.com/finoana rakotoarisoa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="finoana rakotoarisoa" height="30" width="40" /></a>
-<a href="https://instagram.com/megalonia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="megalonia" height="30" width="40" /></a>
+<a href="https://instagram.com/megalonia1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="megalonia" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
